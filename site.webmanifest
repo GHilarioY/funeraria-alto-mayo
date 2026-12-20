@@ -1,0 +1,21 @@
+{
+ "name": "Funeraria Alto Mayo",
+ "short_name": "Alto Mayo",
+ "lang": "es-PE",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#f7f3ec",
+ "theme_color": "#f7f3ec",
+ "icons": [
+  {
+   "src": "img/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
