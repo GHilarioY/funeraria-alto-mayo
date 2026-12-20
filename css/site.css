@@ -445,25 +445,3 @@ a.src::before{content:"↗ "}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .sr-only+section{padding-top:28px!important;border-top:0!important}
 .sr-only+section .sede-photo{margin-top:0}
-/* Pie más compacto y sutil */
-.foot{padding:40px 0 56px!important;font-size:14px;line-height:1.45}
-.f-cols{gap:28px}
-.f-cols h3{font-size:11px;margin:0 0 10px}
-.f-cols li{margin:0}
-.f-cols li a{padding:3px 0}
-.f-cols .tel{font-size:14px}
-.f-cols address{font-size:13px;line-height:1.4;margin:0 0 8px}
-.foot img[width="64"]{width:44px!important;height:44px!important}
-.foot .brand{font-size:13px!important;margin:10px 0 6px!important;letter-spacing:.12em}
-.f-book{gap:8px;margin-top:22px;padding:7px 12px;border-radius:10px;font-size:14px}
-.f-book svg{width:20px;height:20px}
-.f-legal{gap:4px 16px;margin-top:12px;font-size:13px}
-.foot .ex{margin-top:20px;padding-top:14px;font-size:12px;line-height:1.5}
-.ex .credito{font-size:12px}
-@media (max-width:900px){.f-cols{gap:24px 20px}}
-@media (max-width:560px){
-  .foot{padding:32px 0 28px!important;font-size:14px}
-  .f-cols{gap:22px}
-  .f-cols li a,.f-legal a{display:inline-flex;align-items:center;min-height:40px;padding:0}
-  .f-book{min-height:40px}
-}
