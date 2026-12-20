@@ -441,3 +441,4 @@ a.src::before{content:"↗ "}
   .g-grid.more.c7 figure{aspect-ratio:4/3}
   .g-grid.more.c7 figure:last-child{aspect-ratio:4/3}
 }
+.ex .credito{font-size:13px;white-space:nowrap}.ex .credito a{text-decoration:underline;text-underline-offset:2px;color:inherit}.ex .credito a:hover{color:rgba(239,231,218,.9)}
