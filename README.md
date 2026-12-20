@@ -2,10 +2,9 @@
 
 Sitio estático (HTML y CSS) servido con GitHub Pages.
 
-## Al comprar dominio propio
-Cambia `https://ghilarioy.github.io/funeraria-alto-mayo/` por el dominio nuevo en:
-canonical, og:url, og:image, twitter:image y JSON-LD de cada página, `sitemap.xml` y `robots.txt`.
-En `404.html` cambia `<base href="/funeraria-alto-mayo/">` por `<base href="/">`.
+## Dominio
+El sitio se publica en https://funerariaaltomayo.com (archivo `CNAME`). Las URLs absolutas
+(canonical, og, JSON-LD, `sitemap.xml`, `robots.txt`) ya usan ese dominio.
 
 ## Medición
 Cada página trae, comentados en el `<head>`, los bloques de Google Tag Manager y Google Analytics 4.

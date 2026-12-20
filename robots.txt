@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://ghilarioy.github.io/funeraria-alto-mayo/sitemap.xml
+Sitemap: https://funerariaaltomayo.com/sitemap.xml
