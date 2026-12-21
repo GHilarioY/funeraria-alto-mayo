@@ -475,13 +475,3 @@ a.src::before{content:"↗ "}
 .foot2 .f2-links a{white-space:nowrap;padding:2px 0}
 @media (max-width:900px){.foot2 .f2-links{flex-direction:row;flex-wrap:wrap;gap:2px 16px}}
 @media (max-width:560px){.foot2 .f2-links a{display:inline-flex;align-items:center;min-height:40px;padding:0}}
-/* Aviso de cookies */
-.ck-aviso{position:fixed;left:18px;bottom:18px;z-index:60;max-width:440px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.18);padding:14px 16px;font-family:var(--sans);font-size:14px;line-height:1.5}
-.ck-aviso p{margin:0}
-.ck-aviso a{color:var(--gold-ink)}
-.ck-botones{display:flex;gap:8px;margin-top:10px}
-.ck-botones button{flex:1;font:inherit;font-weight:600;min-height:42px;padding:8px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
-.ck-no{background:transparent;color:var(--ink);border:1px solid var(--gold)}
-.ck-si{background:var(--deep);color:#fff;border:1px solid var(--deep)}
-@media (max-width:900px){.ck-aviso{left:10px;right:10px;max-width:none;bottom:calc(84px + env(safe-area-inset-bottom))}}
-.ck-cambiar{font:inherit;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--ink);cursor:pointer}
